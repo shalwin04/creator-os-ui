@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "Studio.ai",
+    "slug": "studio-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mobile",
+    "scheme": "studioai",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
